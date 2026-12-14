@@ -19,5 +19,8 @@ public class CinemaTest {
         mioCinema.assegnaBiglietti();
         System.out.println();
         mioCinema.stampaRiepilogo();
+        
+        input.close();
+		System.exit(0);
     }
 }
