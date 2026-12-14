@@ -20,6 +20,7 @@ public class CinemaTest {
         System.out.println();
         mioCinema.stampaRiepilogo();
         
+        
         input.close();
 		System.exit(0);
     }
