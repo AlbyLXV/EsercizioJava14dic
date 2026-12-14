@@ -9,8 +9,7 @@ public class CinemaTest {
 
         
         do {
-            System.out.print("Inserisci il numero totale di spettatori (0 - "
-                    + mioCinema.getPostiTotali() + "): ");
+            System.out.print("Inserisci il numero totale di spettatori: ");
             int spettatori = input.nextInt();
             mioCinema.setNumeroSpettatori(spettatori);
         } while (mioCinema.getNumeroSpettatori() == -1);
